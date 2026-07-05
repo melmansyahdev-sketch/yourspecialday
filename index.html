@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday | A Little Surprise 🎂</title>
+
+    <meta name="description" content="A little birthday surprise.">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- GIFT ANIMATION -->
+    <!-- ========================= -->
+    <div id="giftAnimation" class="gift-container hidden">
+        <div class="gift-box">
+            <div class="lid"></div>
+            <div class="box"></div>
+        </div>
+    </div>
+
+    <!-- BALLOONS -->
+    <div class="balloons">
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+    </div>
+
+    <!-- BACKGROUND -->
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <!-- ========================= -->
+    <!-- WELCOME -->
+    <!-- ========================= -->
+    <section id="welcome" class="page">
+
+        <div class="card">
+
+            <div class="cake">🎂</div>
+
+            <span class="date">12 July</span>
+
+            <h1>Happy Birthday</h1>
+
+            <p>A little surprise has been prepared just for you.</p>
+
+            <button id="openBtn">🎁 Open Gift</button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MESSAGE -->
+    <!-- ========================= -->
+    <section id="message" class="page hidden">
+
+        <div class="card">
+
+            <div class="cake">🎉</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <p id="typing"></p>
+
+            <button id="nextBtn">Continue →</button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- LETTER -->
+    <!-- ========================= -->
+    <section id="letter" class="page hidden">
+
+        <div class="card">
+
+            <h1>💌</h1>
+
+            <h2>A Little Letter</h2>
+
+            <p id="letterText">
+                Terima kasih sudah meluangkan waktu untuk membuka website sederhana ini.
+                <br><br>
+                Semoga Allah selalu menjaga setiap langkahmu,
+                memberikan kesehatan, kemudahan,
+                dan mengabulkan semua doa terbaikmu.
+            </p>
+
+            <button id="finishBtn">🌙 Finish</button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GALLERY -->
+    <!-- ========================= -->
+    <section id="gallery" class="page hidden">
+
+        <div class="card gallery-card">
+
+            <img id="galleryImage" src="assets/sunset.jpg" alt="Gallery">
+
+            <h2 id="galleryTitle">Every journey begins with a small step.</h2>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CLOSING -->
+    <!-- ========================= -->
+    <section id="closing" class="page hidden">
+
+        <div class="card">
+
+            <div class="cake">🌙</div>
+
+            <h1>Happy Birthday</h1>
+
+            <p>
+                May Allah bless every step of your journey.
+                <br><br>
+                Thank you for opening this little surprise.
+            </p>
+
+            <h3>— Elman</h3>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- AUDIO (FIXED MUSIC) -->
+    <!-- ========================= -->
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="music/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
